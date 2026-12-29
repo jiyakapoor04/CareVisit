@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareVisit | Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>CareVisit</h1>
+        <p>Your journey, supported with care.</p>
+    </header>
+
+    <nav>
+        <a href="#overview">Overview</a>
+        <a href="#pregnancy">Pregnancy</a>
+        <a href="#appointments">Appointments</a>
+        <a href="#medications">Medications</a>
+        <a href="#baby">Baby Care</a>
+    </nav>
+
+    <main>
+
+        <section id="overview">
+            <h2>Welcome to CareVisit</h2>
+            <p>Your personal space for organising maternal and baby care.</p>
+        </section>
+
+        <section class="features" id="pregnancy">
+            <h3>Pregnancy Tracker</h3>
+
+            <p>Enter your estimated due date to calculate your pregnancy week.</p>
+
+            <input type="date" id="dueDate">
+
+            <button onclick="calculateWeek()">Calculate Week</button>
+
+            <p id="result"></p>
+        </section>
+
+        <section class="features" id="appointments">
+            <h3>Appointments</h3>
+
+            <p>Organise upcoming doctor visits and check-ups.</p>
+
+            <input type="text" id="appointmentName"
+                placeholder="Appointment name">
+
+            <input type="date" id="appointmentDate">
+
+            <button onclick="addAppointment()">Add Appointment</button>
+
+            <ul id="appointmentList"></ul>
+        </section>
+
+        <section class="features" id="medications">
+            <h3>Medication Reminders</h3>
+            <p>Keep track of medications prescribed by your healthcare professional.</p>
+            <button>Explore</button>
+        </section>
+
+        <section class="features" id="baby">
+            <h3>Baby Care</h3>
+            <p>Record baby milestones and vaccination appointments.</p>
+            <button>Explore</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CareVisit — Because motherhood doesn't come with a manual.</p>
+    </footer>
+<script src="dashboard.js"></script>
+</body>
+</html>
