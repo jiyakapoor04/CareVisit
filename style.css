@@ -1,0 +1,331 @@
+
+/* ------------------------------
+   1. GLOBAL STYLES
+------------------------------ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --ivory: #F8F4EF;
+    --sage: #DCE8DF;
+    --deep-sage: #526B60;
+    --dusty-rose: #EADDE0;
+    --champagne: #E9E2D5;
+    --text-dark: #40534A;
+    --text-light: #817C74;
+    --white: #FFFFFF;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--ivory);
+    color: var(--text-dark);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* ------------------------------
+   2. NAVIGATION BAR
+------------------------------ */
+
+header {
+    background-color: var(--ivory);
+    padding: 22px 8%;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--deep-sage);
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: var(--text-light);
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--deep-sage);
+}
+
+.nav-button {
+    background-color: var(--sage);
+    color: var(--deep-sage);
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.nav-button:hover {
+    background-color: var(--deep-sage);
+    color: var(--white);
+}
+
+
+/* ------------------------------
+   3. HERO SECTION
+------------------------------ */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+    padding: 85px 8%;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.eyebrow {
+    color: var(--deep-sage);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 5vw, 62px);
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--deep-sage);
+    margin-bottom: 22px;
+}
+
+.hero-description {
+    font-size: 19px;
+    color: var(--text-dark);
+    margin-bottom: 12px;
+}
+
+.hero-subtext {
+    font-size: 15px;
+    color: var(--text-light);
+    max-width: 460px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 32px;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.primary-button {
+    background-color: var(--deep-sage);
+    color: var(--white);
+}
+
+.primary-button:hover {
+    background-color: #40584B;
+    transform: translateY(-2px);
+}
+
+.secondary-button {
+    border: 1px solid var(--deep-sage);
+    color: var(--deep-sage);
+}
+
+.secondary-button:hover {
+    background-color: var(--sage);
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 180px 180px 25px 25px;
+}
+
+
+/* ------------------------------
+   4. ABOUT SECTION
+------------------------------ */
+
+.about {
+    background-color: var(--sage);
+    text-align: center;
+    padding: 85px 15%;
+}
+
+.about h2,
+.features h2,
+.contact h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: 400;
+    color: var(--deep-sage);
+    margin-bottom: 20px;
+}
+
+.about p:last-child {
+    max-width: 720px;
+    margin: auto;
+    color: var(--text-light);
+}
+
+
+/* ------------------------------
+   5. FEATURES SECTION
+------------------------------ */
+
+.features {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.feature-card {
+    background-color: var(--white);
+    padding: 38px 28px;
+    border-radius: 22px;
+    box-shadow: 0 8px 30px rgba(82, 107, 96, 0.06);
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+}
+
+.feature-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    background-color: var(--dusty-rose);
+    color: var(--deep-sage);
+    border-radius: 50%;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--deep-sage);
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    font-size: 14px;
+    color: var(--text-light);
+}
+
+
+/* ------------------------------
+   6. CONTACT SECTION
+------------------------------ */
+
+.contact {
+    background-color: var(--champagne);
+    text-align: center;
+    padding: 75px 15%;
+}
+
+.contact p {
+    color: var(--text-light);
+    margin-bottom: 28px;
+}
+
+
+/* ------------------------------
+   7. FOOTER
+------------------------------ */
+
+footer {
+    background-color: var(--deep-sage);
+    color: var(--ivory);
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+
+/* ------------------------------
+   8. MOBILE RESPONSIVENESS
+------------------------------ */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 55px 7%;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about,
+    .contact {
+        padding: 65px 8%;
+    }
+
+}
