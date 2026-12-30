@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Pregnancy Journal | CareVisit</title>
+    <link rel="stylesheet" href="journal.css">
+</head>
+
+<body>
+    <nav>
+    <a href="dashboard.html">← Back to Dashboard</a>
+</nav>
+
+    <header>
+        <h1>My Pregnancy Journal ♡</h1>
+        <p>Letters to My Little One</p>
+    </header>
+
+    <main>
+
+    <section class="welcome">
+        <h2>A little space for your memories ♡</h2>
+        <p>
+            Every day is a new page in your journey.
+            Write down your thoughts, feelings and little moments
+            that you want to remember forever.
+        </p>
+    </section>
+
+<section class="journal-card">
+
+    <h2>Today's Little Moments ♡</h2>
+    <p class="section-subtitle">
+        A page dedicated to everything you felt today.
+    </p>
+
+    <label for="entryDate">Today's date</label>
+    <input type="date" id="entryDate">
+
+    <label for="mood">How are you feeling today?</label>
+    <select id="mood">
+        <option value="">Choose your mood</option>
+        <option>Happy</option>
+        <option>Peaceful</option>
+        <option>Emotional</option>
+        <option>Tired</option>
+        <option>Anxious</option>
+        <option>Grateful</option>
+    </select>
+
+    <label for="dayNotes">How did your day go?</label>
+    <textarea id="dayNotes" placeholder="Write about your day, your thoughts and little moments..."></textarea>
+
+    <label for="discomfort">Any discomfort or pain you noticed?</label>
+    <textarea id="discomfort" placeholder="Note what you experienced and any observations..."></textarea>
+
+    <label for="babyMoments">Little moments with your baby</label>
+    <textarea id="babyMoments" placeholder="Movements, memories or anything you want to remember..."></textarea>
+
+    <label for="letter">A little letter to my baby ♡</label>
+    <textarea id="letter" placeholder="Dear little one..."></textarea>
+
+    <button onclick="saveEntry()">Save My Memories ♡</button>
+
+</section>
+<section class="memory-book">
+
+    <h2>Our Little Memory Book ♡</h2>
+
+    <p>Every memory deserves a place to stay.</p>
+
+    <div id="entriesList"></div>
+
+</section>
+
+
+</main>
+<script src="journal.js"></script>
+</body>
+</html>

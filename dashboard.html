@@ -21,6 +21,7 @@
         <a href="#appointments">Appointments</a>
         <a href="#medications">Medications</a>
         <a href="#baby">Baby Care</a>
+        <a href="journal.html">Pregnancy Journal ♡</a>
     </nav>
 
     <main>
@@ -59,15 +60,53 @@
 
         <section class="features" id="medications">
             <h3>Medication Reminders</h3>
-            <p>Keep track of medications prescribed by your healthcare professional.</p>
-            <button>Explore</button>
-        </section>
 
-        <section class="features" id="baby">
-            <h3>Baby Care</h3>
-            <p>Record baby milestones and vaccination appointments.</p>
-            <button>Explore</button>
-        </section>
+            <p>Keep track of your prescribed medications.</p>
+
+            <input
+                type="text"
+                id="medicationName"
+                placeholder="Medication name"
+    >
+
+        <input
+            type="time"
+            id="medicationTime"
+    >
+
+        <button onclick="addMedication()">Add Medication</button>
+
+        <ul id="medicationList"></ul>
+    </section>
+        
+<section class="features" id="baby">
+    <h3>Baby Care</h3>
+    <p>Keep track of your baby's developmental milestones.</p>
+
+    <h4>Baby Milestones</h4>
+
+    <input type="text" id="milestoneName"
+        placeholder="Enter milestone (e.g. First smile)">
+
+    <input type="date" id="milestoneDate">
+
+    <button onclick="addMilestone()">Add Milestone</button>
+
+    <ul id="milestoneList"></ul>
+    <h4>Vaccination Records</h4>
+
+<input type="text" id="vaccineName"
+    placeholder="Enter vaccine name">
+
+<input type="date" id="vaccineDate">
+
+<input type="date" id="nextVaccineDate">
+
+<button onclick="addVaccine()">Add Vaccination Record</button>
+
+<ul id="vaccineList"></ul>
+</section>
+
 
     </main>
 

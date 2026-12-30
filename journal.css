@@ -1,0 +1,134 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F5EFE8;
+    color: #66564D;
+    font-family: 'Georgia', serif;
+}
+
+/* Journal heading */
+header {
+    text-align: center;
+    padding: 55px 20px;
+    background-color: #EADDE0;
+}
+
+header h1 {
+    font-size: 38px;
+    color: #765C59;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 17px;
+    color: #8B7770;
+    font-style: italic;
+}
+
+/* Main journal area */
+main {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 20px;
+}
+/* Journal introduction */
+.welcome {
+    background-color: #FFFCF9;
+    padding: 35px;
+    border-radius: 18px;
+    text-align: center;
+    margin-bottom: 30px;
+    border: 1px solid #E9E2D5;
+}
+
+.welcome h2 {
+    color: #765C59;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    color: #8B7770;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* Daily journal card */
+.journal-card {
+    background-color: #FFFCF9;
+    padding: 35px;
+    border-radius: 20px;
+    border: 1px solid #E9E2D5;
+    box-shadow: 0 5px 20px rgba(102, 86, 77, 0.06);
+}
+
+.journal-card h2 {
+    color: #765C59;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    color: #8B7770;
+    margin-bottom: 28px;
+    line-height: 1.6;
+}
+
+.journal-card label {
+    display: block;
+    color: #765C59;
+    margin: 20px 0 8px;
+    font-size: 15px;
+}
+
+.journal-card input,
+.journal-card select,
+.journal-card textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #E9E2D5;
+    border-radius: 10px;
+    background-color: #F8F4EF;
+    color: #66564D;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.journal-card textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.journal-card button {
+    margin-top: 25px;
+    padding: 13px 22px;
+    background-color: #526B60;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 15px;
+}
+/* Journal navigation */
+nav {
+    padding: 18px 35px;
+    background-color: #FFFCF9;
+}
+
+nav a {
+    color: #765C59;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #526B60;
+}
