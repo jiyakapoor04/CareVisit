@@ -1,4 +1,5 @@
 console.log("CareVisit JavaScript is connected!");
+let appointments = JSON.parse(localStorage.getItem("appointments")) || [];
 function calculateWeek() {
 
     let dueDate = document.getElementById("dueDate").value;
@@ -56,38 +57,66 @@ function calculateWeek() {
 }
 function addAppointment() {
 
-    // Get the values entered by the user
     let name = document.getElementById("appointmentName").value;
     let date = document.getElementById("appointmentDate").value;
 
-    // Check whether both fields are filled
     if (name === "" || date === "") {
         alert("Please enter an appointment name and date.");
         return;
     }
 
-    // Create a new list item
-    let li = document.createElement("li");
+    // Add the appointment to our array
+    appointments.push({
+        name: name,
+        date: date
+    });
 
-    // Add appointment details
-    li.textContent = name + " - " + date + " ";
+    // Save appointments in browser storage
+    localStorage.setItem("appointments", JSON.stringify(appointments));
 
-    // Create a delete button
-    let deleteButton = document.createElement("button");
-    deleteButton.textContent = "Delete";
+    // Display the updated list
+    renderAppointments();
 
-    // Delete the appointment when clicked
-    deleteButton.onclick = function() {
-        li.remove();
-    };
-
-    // Add the button to the list item
-    li.appendChild(deleteButton);
-
-    // Display the appointment on the page
-    document.getElementById("appointmentList").appendChild(li);
-
-    // Clear the input fields
+    // Clear input fields
     document.getElementById("appointmentName").value = "";
     document.getElementById("appointmentDate").value = "";
 }
+function renderAppointments() {
+
+    // Find the appointment list
+    let list = document.getElementById("appointmentList");
+
+    // Clear the existing list
+    list.innerHTML = "";
+
+    // Display every saved appointment
+    appointments.forEach(function(appointment, index) {
+
+        let li = document.createElement("li");
+
+        li.textContent = appointment.name + " - " + appointment.date + " ";
+
+        // Create delete button
+        let deleteButton = document.createElement("button");
+
+        deleteButton.textContent = "Delete";
+
+        deleteButton.onclick = function() {
+
+            // Remove appointment from array
+            appointments.splice(index, 1);
+
+            // Update browser storage
+            localStorage.setItem("appointments", JSON.stringify(appointments));
+
+            // Refresh displayed list
+            renderAppointments();
+        };
+
+        li.appendChild(deleteButton);
+
+        list.appendChild(li);
+    });
+}
+    
+renderAppointments();
