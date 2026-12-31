@@ -132,3 +132,102 @@ nav a {
 nav a:hover {
     color: #526B60;
 }
+/* Photo Scrapbook */
+
+.photo-memories {
+    margin-top: 45px;
+    background-color: #FFFCF9;
+    padding: 35px;
+    border-radius: 20px;
+    border: 1px solid #E9E2D5;
+    box-shadow: 0 5px 20px rgba(102, 86, 77, 0.06);
+}
+
+.photo-memories h2 {
+    color: #765C59;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.photo-memories label {
+    display: block;
+    color: #765C59;
+    margin: 20px 0 8px;
+}
+
+.photo-memories input,
+.photo-memories textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #E9E2D5;
+    border-radius: 10px;
+    background-color: #F8F4EF;
+    color: #66564D;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.photo-memories textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.photo-memories button {
+    margin-top: 22px;
+    padding: 13px 22px;
+    background-color: #526B60;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.photo-memories button:hover {
+    background-color: #40534A;
+}
+/* Scrapbook Photo Gallery */
+
+#photoGallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.photo-card {
+    background-color: #F3E8E4;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid #EADDE0;
+    box-shadow: 0 4px 12px rgba(102, 86, 77, 0.08);
+    text-align: center;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 5px solid #FFFCF9;
+    margin-bottom: 15px;
+}
+
+.photo-card h3 {
+    color: #765C59;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.photo-card p {
+    color: #8B7770;
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.photo-card button {
+    background-color: #EADDE0;
+    color: #765C59;
+    margin-top: 15px;
+}

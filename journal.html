@@ -74,7 +74,38 @@
     <div id="entriesList"></div>
 
 </section>
+<section class="photo-memories">
 
+    <h2>Little Moments, Forever ♡</h2>
+
+    <p class="section-subtitle">
+        A scrapbook of memories I never want to forget.
+    </p>
+
+    <label for="photoTitle">Give this memory a title</label>
+    <input
+        type="text"
+        id="photoTitle"
+        placeholder="Our first sonography..."
+    >
+
+    <label for="photoDate">When was this moment?</label>
+    <input type="date" id="photoDate">
+
+    <label for="photoCaption">A little note about this memory</label>
+    <textarea
+        id="photoCaption"
+        placeholder="Something I want to remember about this day..."
+    ></textarea>
+
+    <label for="photoFile">Choose a photograph</label>
+    <input type="file" id="photoFile" accept="image/*">
+
+    <button onclick="savePhoto()">Add to My Scrapbook ♡</button>
+
+    <div id="photoGallery"></div>
+
+</section>
 
 </main>
 <script src="journal.js"></script>
